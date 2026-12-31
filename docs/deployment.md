@@ -1,0 +1,6 @@
+# Deployment and integration checklist (proposed)
+- Discovery: agree which fields are public, the canonical source, content owner, publication workflow and intended visitors. Use the public site and resume as stakeholder entry points.
+- Map source records into a stable public schema. Reject unsafe links and malformed records, never copy the internal row wholesale. Admin authorization, authentication, protected editing, backups and source provenance are production concerns beyond this local reference.
+- Test: add or edit a public entry and verify both resume and JSON reflect the change; reject an invalid record while retaining the previous view; verify private entries cannot appear in search or rendered HTML; confirm mobile accessibility, link status and HTTPS. Run the included contract and HTTP tests.
+- Publish atomically: generate and validate a staging snapshot, retain the last known good release, canary the public API and resume. Do not re-enable superseded public resume URLs. Confirm no private content in sitemap/cache; use update monitoring and rollback on regressions.
+- Success metrics to establish with the owner: stale-record incidence, API reliability/latency, search result precision on a curated query set, time-to-publish and broken-link rate. No measured business results are claimed.

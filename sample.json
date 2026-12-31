@@ -1,0 +1,28 @@
+{
+  "name": "Example Researcher",
+  "private_notes": "Synthetic private note, never returned",
+  "entries": [
+    {
+      "id": "p1",
+      "title": "Language evaluation toolkit",
+      "summary": "Illustrative multilingual language model evaluation protocol.",
+      "url": "https://example.org/language",
+      "category": "research",
+      "visibility": "public",
+      "private_email": "never distributed"
+    },
+    {
+      "id": "p2",
+      "title": "Document retrieval tutorial",
+      "summary": "Example retrieval prototype with citations and ranking.",
+      "url": "https://example.org/retrieval",
+      "category": "teaching",
+      "visibility": "public"
+    },
+    {
+      "id": "p3",
+      "title": "Internal draft fixture",
+      "visibility": "private"
+    }
+  ]
+}
